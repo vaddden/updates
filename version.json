@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {"path": "mods/mod1.jar", "hash": "a1b2c3"},
+    {"path": "config/settings.cfg", "hash": "d4e5f6"}
+  ]
+}
